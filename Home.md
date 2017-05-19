@@ -51,3 +51,14 @@ The NUHM2 Higgsino study
     They were downloaded to `ouhep05@nhn:/raid05/atlas/data/NUHM2/SUSY_DAOD/p2952`
 
 ---
+* 20170518
+  * Request the TRUTH3 derivation
+  * The list of the dataset:
+    `mc15_13TeV.370617.MGPy8EG_A14N23LO_NUHM2_m12_300_weak.evgen.EVNT.e4209`
+    `mc15_13TeV.370618.MGPy8EG_A14N23LO_NUHM2_m12_350_weak.evgen.EVNT.e4209`
+    `mc15_13TeV.370619.MGPy8EG_A14N23LO_NUHM2_m12_400_weak.evgen.EVNT.e4209`
+    `mc15_13TeV.370620.MGPy8EG_A14N23LO_NUHM2_m12_500_weak.evgen.EVNT.e4209`
+    `mc15_13TeV.370621.MGPy8EG_A14N23LO_NUHM2_m12_600_weak.evgen.EVNT.e4209`
+    `mc15_13TeV.370622.MGPy8EG_A14N23LO_NUHM2_m12_700_weak.evgen.EVNT.e4209`
+    `mc15_13TeV.370623.MGPy8EG_A14N23LO_NUHM2_m12_800_weak.evgen.EVNT.e4209`
+
