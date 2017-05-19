@@ -53,6 +53,7 @@ The NUHM2 Higgsino study
 ---
 * 20170518
   * Request the TRUTH3 derivation
+    * The train for TRUTH3 derivation: [https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=12254](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=12254)
   * The list of the dataset:
     `mc15_13TeV.370617.MGPy8EG_A14N23LO_NUHM2_m12_300_weak.evgen.EVNT.e4209`
     `mc15_13TeV.370618.MGPy8EG_A14N23LO_NUHM2_m12_350_weak.evgen.EVNT.e4209`
@@ -61,4 +62,4 @@ The NUHM2 Higgsino study
     `mc15_13TeV.370621.MGPy8EG_A14N23LO_NUHM2_m12_600_weak.evgen.EVNT.e4209`
     `mc15_13TeV.370622.MGPy8EG_A14N23LO_NUHM2_m12_700_weak.evgen.EVNT.e4209`
     `mc15_13TeV.370623.MGPy8EG_A14N23LO_NUHM2_m12_800_weak.evgen.EVNT.e4209`
-
+    
