@@ -36,7 +36,7 @@ The NUHM2 Higgsino study
 * 20170502
   * The train for SUSY16 p2952: [https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=11931](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=11931)
   * The SUSY16 p2952 are downloaded to
-    * ouhep04@cern: `/UserDisk2/yushen/NUHM/SUSY2_derivations/p2952`
+    * ouhep04@cern: `/UserDisk2/yushen/NUHM2/SUSY_DAOD/p2952`
     * ouhep05@nhn: `/raid05/atlas/data/NUHM2/SUSY_DAOD/p2952`
   * The list of dataset
     `mc15_13TeV.370617.MGPy8EG_A14N23LO_NUHM2_m12_300_weak.merge.DAOD_SUSY16.e4209_a766_a821_r7676_p2952`
@@ -62,8 +62,8 @@ The NUHM2 Higgsino study
     `mc15_13TeV.370622.MGPy8EG_A14N23LO_NUHM2_m12_700_weak.evgen.EVNT.e4209`
     `mc15_13TeV.370623.MGPy8EG_A14N23LO_NUHM2_m12_800_weak.evgen.EVNT.e4209`
   * The official productions:
+    * ouhep04@cern: `/UserDisk2/yushen/NUHM2/SUSY_DAOD/TRUTH3`
     * ouhep05@nhn: `/raid05/atlas/data/NUHM2/SUSY_DAOD/TRUTH3`
-    * ouhep04@cern: `/UserDisk2/yushen/NUHM/SUSY2_derivations/TRUTH3`
   * My private productions:
     * ouhep05@nhn: `/home/shen/raid05/Higgsino/TRUTH3_DAOD/`
     * I sent my private productions to Judita because the official productions are not ready at that time.
@@ -80,5 +80,5 @@ The NUHM2 Higgsino study
     `mc15_13TeV.370622.MGPy8EG_A14N23LO_NUHM2_m12_700_weak.evgen.log.e4209`
     `mc15_13TeV.370623.MGPy8EG_A14N23LO_NUHM2_m12_800_weak.evgen.log.e4209`
   * The log files are downloaded to
-    * ouhep04@cern: `/UserDisk2/yushen/NUHM/evgen`
+    * ouhep04@cern: `/UserDisk2/yushen/NUHM2/evgen`
     * ouhep05@nhn: `/raid05/atlas/data/NUHM2/evgen`
