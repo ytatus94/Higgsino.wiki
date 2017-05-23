@@ -63,7 +63,7 @@ The NUHM2 Higgsino study
     `mc15_13TeV.370622.MGPy8EG_A14N23LO_NUHM2_m12_700_weak.evgen.EVNT.e4209`
     `mc15_13TeV.370623.MGPy8EG_A14N23LO_NUHM2_m12_800_weak.evgen.EVNT.e4209`
   * The official productions:
-    * ouhep05@nhn: `/raid05/atlas/data/NUHM2/weakMC/TRUTH3/`
+    * ouhep05@nhn: `/raid05/atlas/data/NUHM2/SUSY_DAOD/TRUTH3`
     * ouhep04@cern: `/UserDisk2/yushen/NUHM/SUSY2_derivations/TRUTH3`
   * My private productions:
     * ouhep05@nhn: `/home/shen/raid05/Higgsino/TRUTH3_DAOD/`
