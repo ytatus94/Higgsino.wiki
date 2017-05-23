@@ -49,6 +49,7 @@ The NUHM2 Higgsino study
     `mc15_13TeV.370623.MGPy8EG_A14N23LO_NUHM2_m12_800_weak.merge.DAOD_SUSY16.e4209_a766_a821_r7676_p2952`
 
 ---
+
 * 20170518
   * Request the TRUTH3 derivation
     * The train for TRUTH3 derivation: [https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=12254](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=12254)
@@ -66,3 +67,18 @@ The NUHM2 Higgsino study
   * My private productions:
     * ouhep05@nhn: `/home/shen/raid05/Higgsino/TRUTH3_DAOD/`
     * I sent my private productions to Judita because the official productions are not ready at that time.
+
+---
+
+* 20170523
+  * The list of evgen log files
+    `mc15_13TeV.370617.MGPy8EG_A14N23LO_NUHM2_m12_300_weak.evgen.log.e4209`
+    `mc15_13TeV.370618.MGPy8EG_A14N23LO_NUHM2_m12_350_weak.evgen.log.e4209`
+    `mc15_13TeV.370619.MGPy8EG_A14N23LO_NUHM2_m12_400_weak.evgen.log.e4209`
+    `mc15_13TeV.370620.MGPy8EG_A14N23LO_NUHM2_m12_500_weak.evgen.log.e4209`
+    `mc15_13TeV.370621.MGPy8EG_A14N23LO_NUHM2_m12_600_weak.evgen.log.e4209`
+    `mc15_13TeV.370622.MGPy8EG_A14N23LO_NUHM2_m12_700_weak.evgen.log.e4209`
+    `mc15_13TeV.370623.MGPy8EG_A14N23LO_NUHM2_m12_800_weak.evgen.log.e4209`
+  * The log files are downloaded to
+    * ouhep04@cern: `/UserDisk2/yushen/NUHM/evgen`
+    * ouhep05@nhn: `/raid05/atlas/data/NUHM2/evgen`
