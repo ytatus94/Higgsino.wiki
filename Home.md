@@ -9,6 +9,7 @@ The NUHM2 Higgsino study
   * Meeting time: Monday at 2pm.
   * [JIRA](https://its.cern.ch/jira/projects/HIGGSINO/issues/HIGGSINO-20?filter=allopenissues)
   * [EB meeting](https://indico.cern.ch/event/645489/)
+  * [Internal note](https://cds.cern.ch/record/2235272)
 * The common framework
   * Discussion: [https://indico.cern.ch/event/610940/](https://indico.cern.ch/event/610940/)
   * Joey's talk: [https://indico.cern.ch/event/610949/contributions/2563784/attachments/1448277/2232107/2017-04-24_Framework_and_Ntuple_Updates.pdf](https://indico.cern.ch/event/610949/contributions/2563784/attachments/1448277/2232107/2017-04-24_Framework_and_Ntuple_Updates.pdf)
