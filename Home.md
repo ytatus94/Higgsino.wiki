@@ -20,7 +20,7 @@ The NUHM2 Higgsino study
   * The common ntuples are downloaded to
     * ouhep04@cern: `/UserDisk2/yushen/Higgsino`
     * ouhep05@nhn: `/raid05/atlas/data/Higgsino`
-  * Spreadsheet for cutflow comparison: [https://docs.google.com/spreadsheets/d/15gDZOmVWXdwX_1LQgPdSk_EhdbcNeFzuqZK12Wm7HHI/edit#gid=0](https://docs.google.com/spreadsheets/d/15gDZOmVWXdwX_1LQgPdSk_EhdbcNeFzuqZK12Wm7HHI/edit#gid=0)
+  * [Spreadsheet](https://docs.google.com/spreadsheets/d/15gDZOmVWXdwX_1LQgPdSk_EhdbcNeFzuqZK12Wm7HHI/edit#gid=0) for cutflow comparison
 * Discussion of Interpretations for Compressed Paper: [https://its.cern.ch/jira/browse/HIGGSINO-24](https://its.cern.ch/jira/browse/HIGGSINO-24)
 
 ---
