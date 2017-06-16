@@ -11,9 +11,9 @@ The NUHM2 Higgsino study
   * [EB meeting](https://indico.cern.ch/event/645489/)
   * [Internal note](https://cds.cern.ch/record/2235272)
 * The common framework
-  * Discussion: [https://indico.cern.ch/event/610940/](https://indico.cern.ch/event/610940/)
-  * Joey's talk: [https://indico.cern.ch/event/610949/contributions/2563784/attachments/1448277/2232107/2017-04-24_Framework_and_Ntuple_Updates.pdf](https://indico.cern.ch/event/610949/contributions/2563784/attachments/1448277/2232107/2017-04-24_Framework_and_Ntuple_Updates.pdf)
-  * SVN: [https://gitlab.cern.ch/atlas-phys-susy-higgsino/SusySkimHiggsino](https://gitlab.cern.ch/atlas-phys-susy-higgsino/SusySkimHiggsino)
+  * [Discussion](https://indico.cern.ch/event/610940/)
+  * [Joey's talk](https://indico.cern.ch/event/610949/contributions/2563784/attachments/1448277/2232107/2017-04-24_Framework_and_Ntuple_Updates.pdf)
+  * [SVN](https://gitlab.cern.ch/atlas-phys-susy-higgsino/SusySkimHiggsino)
   * The common ntuple maker relies on the [SusySkimMaker](https://gitlab.cern.ch/SusySkimAna/SusySkimMaker)
 * The common ntuples:
   * JIRA ticket for the production notification: [https://its.cern.ch/jira/browse/HIGGSINO-16](https://its.cern.ch/jira/browse/HIGGSINO-16)
