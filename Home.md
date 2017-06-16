@@ -86,3 +86,9 @@ The NUHM2 Higgsino study
   * The log files are downloaded to
     * ouhep04@cern: `/UserDisk2/yushen/NUHM2/evgen`
     * ouhep05@nhn: `/raid05/atlas/data/NUHM2/evgen`
+
+---
+
+* Truth study
+  * [SimpleAnalysis](https://gitlab.cern.ch/atlas-phys-susy-wg/SimpleAnalysis) from SUSY WG
+  * [SimpleAnalysis](https://gitlab.cern.ch/atlas-phys-susy-higgsino/SimpleAnalysis) from higgsino (Jesse Liu)
