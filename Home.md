@@ -29,6 +29,8 @@ The NUHM2 Higgsino study
   * [SimpleAnalysis](https://gitlab.cern.ch/atlas-phys-susy-wg/SimpleAnalysis) from SUSY WG
   * [SimpleAnalysis](https://gitlab.cern.ch/atlas-phys-susy-higgsino/SimpleAnalysis) from higgsino (Jesse Liu)
 
+* Chris' test samples: `/afs/cern.ch/work/w/walker/public/Abe.01/`
+
 ---
 
 * Pat's presentation in the Higgsino working group kick off meeting (20160711): [https://indico.cern.ch/event/544559/contributions/2240365/attachments/1307337/1954512/Oklahoma_plans.pdf](https://indico.cern.ch/event/544559/contributions/2240365/attachments/1307337/1954512/Oklahoma_plans.pdf)
