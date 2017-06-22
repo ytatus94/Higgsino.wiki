@@ -96,3 +96,6 @@ The NUHM2 Higgsino study
     * ouhep05@nhn: `/raid05/atlas/data/NUHM2/evgen`
 
 ---
+
+* [MadGraph5_aMC](https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/MadGraph5aMCatNLOForAtlas)
+* Higgsino simplified model [MadGraphControl](https://svnweb.cern.ch/trac/atlasoff/browser/Generators/MC15JobOptions/trunk/common/MadGraph/MadGraphControl_SimplifiedModel_higgsino.py)
