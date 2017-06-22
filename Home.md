@@ -8,7 +8,7 @@ The NUHM2 Higgsino study
 [https://indico.cern.ch/category/3818/](https://indico.cern.ch/category/3818/)
   * Meeting time: Monday at 2pm.
   * [JIRA](https://its.cern.ch/jira/projects/HIGGSINO/issues/HIGGSINO-20?filter=allopenissues)
-  * [EB meeting](https://indico.cern.ch/event/645489/)
+  * EB meeting: [1st](https://indico.cern.ch/event/645489/), [2nd](https://indico.cern.ch/event/648343/)
   * [Internal note](https://cds.cern.ch/record/2235272)
 * The common framework
   * [Discussion](https://indico.cern.ch/event/610940/)
@@ -94,4 +94,3 @@ The NUHM2 Higgsino study
     * ouhep05@nhn: `/raid05/atlas/data/NUHM2/evgen`
 
 ---
-
