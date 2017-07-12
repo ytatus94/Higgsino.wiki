@@ -99,3 +99,4 @@ The NUHM2 Higgsino study
 
 * [MadGraph5_aMC](https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/MadGraph5aMCatNLOForAtlas)
 * Higgsino simplified model [MadGraphControl](https://svnweb.cern.ch/trac/atlasoff/browser/Generators/MC15JobOptions/trunk/common/MadGraph/MadGraphControl_SimplifiedModel_higgsino.py)
+* [Cross section](https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/trunk/data/mc15_13TeV/MGPy8EG_A14N23LO_Higgsino_2L.txt) file
