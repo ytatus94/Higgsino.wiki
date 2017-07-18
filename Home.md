@@ -7,7 +7,7 @@ The NUHM2 Higgsino study
 * The Indico page of Higgsino Working Group: 
 [https://indico.cern.ch/category/3818/](https://indico.cern.ch/category/3818/)
   * Meeting time: Monday at 2pm.
-  * [JIRA](https://its.cern.ch/jira/projects/HIGGSINO/issues/HIGGSINO-20?filter=allopenissues)
+  * [JIRA](https://its.cern.ch/jira/projects/HIGGSINO/issues/HIGGSINO-28?filter=allopenissues)
   * EB meeting: [1st](https://indico.cern.ch/event/645489/), [2nd](https://indico.cern.ch/event/648343/)
   * [Internal note](https://cds.cern.ch/record/2235272)
 * The common framework
