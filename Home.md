@@ -107,3 +107,9 @@ The NUHM2 Higgsino study
 ---
 
 MC production request: [ATLMCPROD-4894](https://its.cern.ch/jira/browse/ATLMCPROD-4894)
+
+---
+
+Wino/bino interpretation
+* [https://gitlab.cern.ch/atlas-phys-susy-higgsino/SusySkimHiggsino/blob/master/Root/HiggsinoSelector.cxx#L1521](https://gitlab.cern.ch/atlas-phys-susy-higgsino/SusySkimHiggsino/blob/master/Root/HiggsinoSelector.cxx#L1521)
+* [https://gitlab.cern.ch/atlas-phys-susy-higgsino/SusySkimHiggsino/blob/master/Root/HiggsinoSelector.cxx#L1545](https://gitlab.cern.ch/atlas-phys-susy-higgsino/SusySkimHiggsino/blob/master/Root/HiggsinoSelector.cxx#L1545)
