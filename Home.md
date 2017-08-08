@@ -113,3 +113,10 @@ MC production request: [ATLMCPROD-4894](https://its.cern.ch/jira/browse/ATLMCPRO
 Wino/bino interpretation
 * [https://gitlab.cern.ch/atlas-phys-susy-higgsino/SusySkimHiggsino/blob/master/Root/HiggsinoSelector.cxx#L1521](https://gitlab.cern.ch/atlas-phys-susy-higgsino/SusySkimHiggsino/blob/master/Root/HiggsinoSelector.cxx#L1521)
 * [https://gitlab.cern.ch/atlas-phys-susy-higgsino/SusySkimHiggsino/blob/master/Root/HiggsinoSelector.cxx#L1545](https://gitlab.cern.ch/atlas-phys-susy-higgsino/SusySkimHiggsino/blob/master/Root/HiggsinoSelector.cxx#L1545)
+
+---
+
+Samples for reweigting
+* `MGPy8EG_A14N23LO_SM_Higgsino_140_100_2LMET50_MadSpin_SusySkimHiggsino_v1.8b_SUSY16_tree_NoSys.root`
+* `MGPy8EG_A14N23LO_SM_Higgsino_160_100_2LMET50_MadSpin_SusySkimHiggsino_v1.8b_SUSY16_tree_NoSys.root`
+* `MGPy8EG_A14N23LO_SM_Higgsino_170_150_2LMET50_MadSpin_SusySkimHiggsino_v1.8b_SUSY16_tree_NoSys.root`
