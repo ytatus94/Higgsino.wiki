@@ -108,6 +108,7 @@ The NUHM2 Higgsino study
 ---
 
 MC production request: [ATLMCPROD-4894](https://its.cern.ch/jira/browse/ATLMCPROD-4894)
+* MC production [train](https://prodtask-dev.cern.ch/prodtask/inputlist_with_request/13302/)
 
 ---
 
