@@ -11,6 +11,7 @@ The NUHM2 Higgsino study
   * EB meeting: [1st](https://indico.cern.ch/event/645489/), [2nd](https://indico.cern.ch/event/648343/)
   * [Internal note](https://cds.cern.ch/record/2235272)
   * [Unblinding results](https://its.cern.ch/jira/browse/HIGGSINO-46)
+  * [SUSY approval](https://indico.cern.ch/event/658796/)
 * The common framework
   * [Discussion](https://indico.cern.ch/event/610940/)
   * [Joey's talk](https://indico.cern.ch/event/610949/contributions/2563784/attachments/1448277/2232107/2017-04-24_Framework_and_Ntuple_Updates.pdf)
