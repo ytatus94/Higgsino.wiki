@@ -123,3 +123,9 @@ Common ntuple v1.8 samples for reweigting
 * `MGPy8EG_A14N23LO_SM_Higgsino_160_100_2LMET50_MadSpin_SusySkimHiggsino_v1.8b_SUSY16_tree_NoSys.root`
 * `MGPy8EG_A14N23LO_SM_Higgsino_170_150_2LMET50_MadSpin_SusySkimHiggsino_v1.8b_SUSY16_tree_NoSys.root`
 * `MGPy8EG_A14N23LO_SM_Higgsino_190_150_2LMET50_MadSpin_SusySkimHiggsino_v1.8b_SUSY16_tree_NoSys.root`
+
+---
+
+SUSY16 and TRUTH3 request for new NUHM2 samples
+* Requests: [ATLSUSYDPD-1019](https://its.cern.ch/jira/browse/ATLSUSYDPD-1019)
+* Trains: [train 1](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13441), [train 2](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13442)
