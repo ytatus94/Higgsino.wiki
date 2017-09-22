@@ -25,7 +25,7 @@ The NUHM2 Higgsino study
   * [Spreadsheet](https://docs.google.com/spreadsheets/d/15gDZOmVWXdwX_1LQgPdSk_EhdbcNeFzuqZK12Wm7HHI/edit#gid=0) for cutflow comparison
 * Discussion of Interpretations for Compressed Paper: [https://its.cern.ch/jira/browse/HIGGSINO-24](https://its.cern.ch/jira/browse/HIGGSINO-24)
 * Discussion of NUHM2: [https://its.cern.ch/jira/browse/HIGGSINO-28](https://its.cern.ch/jira/browse/HIGGSINO-28)
-
+42 and 45 also need to read
 ---
 
 * Truth study
