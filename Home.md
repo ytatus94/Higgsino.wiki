@@ -9,24 +9,28 @@ The NUHM2 Higgsino study
   * Meeting time: Monday at 2pm.
   * [Internal note](https://cds.cern.ch/record/2235272)
   * [JIRA](https://its.cern.ch/jira/projects/HIGGSINO/issues/HIGGSINO-28?filter=allopenissues)
+    * [HIGGSINO-16](https://its.cern.ch/jira/browse/HIGGSINO-16): The production notification
     * [HIGGSINO-24](https://its.cern.ch/jira/browse/HIGGSINO-24): Discussion of Interpretations for Compressed Paper
     * [HIGGSINO-28](https://its.cern.ch/jira/browse/HIGGSINO-28): Discussion of NUHM2
     * 42 and 45 also need to read
     * [HIGGSINO-46](https://its.cern.ch/jira/browse/HIGGSINO-46): Unblinding results
+    * [HIGGSINO-57](https://its.cern.ch/jira/browse/HIGGSINO-57): v1.9 production
   * EB meeting: [1st](https://indico.cern.ch/event/645489/) by Joey, [2nd](https://indico.cern.ch/event/648343/) by Joana
   * [SUSY approval](https://indico.cern.ch/event/658796/) by Sheena
   * [Joana's talk](https://indico.cern.ch/event/579467/contributions/2645956/attachments/1486142/2307852/CompressedPostFAR_JMM_300617.pdf)
+
+---
+
 * The common framework
   * [Discussion](https://indico.cern.ch/event/610940/)
   * [Joey's talk](https://indico.cern.ch/event/610949/contributions/2563784/attachments/1448277/2232107/2017-04-24_Framework_and_Ntuple_Updates.pdf)
   * [SVN](https://gitlab.cern.ch/atlas-phys-susy-higgsino/SusySkimHiggsino)
   * The common ntuple maker relies on the [SusySkimMaker](https://gitlab.cern.ch/SusySkimAna/SusySkimMaker)
 * The common ntuples:
-  * JIRA ticket for the production notification: [https://its.cern.ch/jira/browse/HIGGSINO-16](https://its.cern.ch/jira/browse/HIGGSINO-16)
+  * [Spreadsheet](https://docs.google.com/spreadsheets/d/15gDZOmVWXdwX_1LQgPdSk_EhdbcNeFzuqZK12Wm7HHI/edit#gid=0) for cutflow comparison
   * The common ntuples are downloaded to
     * ouhep04@cern: `/UserDisk2/yushen/Higgsino`
     * ouhep05@nhn: `/raid05/atlas/data/Higgsino`
-  * [Spreadsheet](https://docs.google.com/spreadsheets/d/15gDZOmVWXdwX_1LQgPdSk_EhdbcNeFzuqZK12Wm7HHI/edit#gid=0) for cutflow comparison
 
 ---
 
@@ -53,12 +57,10 @@ The NUHM2 Higgsino study
 ---
 
 * 20170424
-  * I request SUSY16 with p2952 for NUHM2. 
-  * Here is the JIRA ticket:
-[https://its.cern.ch/jira/browse/ATLSUSYDPD-879?filter=-2](https://its.cern.ch/jira/browse/ATLSUSYDPD-879?filter=-2)
+  * I request SUSY16 with p2952 for NUHM2. See JIRA ticket [ATLSUSYDPD-879](https://its.cern.ch/jira/browse/ATLSUSYDPD-879?filter=-2)
   * I confirmed with Joey that p2952 is the current tag they are using now.
 * 20170502
-  * The train for SUSY16 p2952: [https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=11931](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=11931)
+  * The [train](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=11931) for SUSY16 p2952.
   * The SUSY16 p2952 are downloaded to
     * ouhep04@cern: `/UserDisk2/yushen/NUHM2/SUSY_DAOD/p2952`
     * ouhep05@nhn: `/raid05/atlas/data/NUHM2/SUSY_DAOD/p2952`
@@ -76,7 +78,7 @@ The NUHM2 Higgsino study
 
 * 20170518
   * Request the TRUTH3 derivation
-    * The train for TRUTH3 derivation: [https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=12254](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=12254)
+    * The [train](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=12254) for TRUTH3 derivation.
   * The list of the dataset:
     `mc15_13TeV.370617.MGPy8EG_A14N23LO_NUHM2_m12_300_weak.evgen.EVNT.e4209`
     `mc15_13TeV.370618.MGPy8EG_A14N23LO_NUHM2_m12_350_weak.evgen.EVNT.e4209`
