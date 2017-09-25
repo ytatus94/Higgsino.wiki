@@ -41,7 +41,13 @@ The NUHM2 Higgsino study
 * Pat's presentation in the Higgsino working group kick off meeting (20160711): [https://indico.cern.ch/event/544559/contributions/2240365/attachments/1307337/1954512/Oklahoma_plans.pdf](https://indico.cern.ch/event/544559/contributions/2240365/attachments/1307337/1954512/Oklahoma_plans.pdf)
 * Baer's paper: [https://arxiv.org/abs/1604.07438](https://arxiv.org/abs/1604.07438)
 * Baer's talk at SUSY16 conference: [https://indico.cern.ch/event/443176/contributions/2195542/attachments/1303038/1946804/SUSY2016.pdf](https://indico.cern.ch/event/443176/contributions/2195542/attachments/1303038/1946804/SUSY2016.pdf)
-* Judita's presentation (20170424): [https://indico.cern.ch/event/610949/contributions/2566984/attachments/1448261/2232347/NUHM2_Higgsino.pdf](https://indico.cern.ch/event/610949/contributions/2566984/attachments/1448261/2232347/NUHM2_Higgsino.pdf)
+* Judita's presentation:
+  * [20170424](https://indico.cern.ch/event/610949/contributions/2566984/attachments/1448261/2232347/NUHM2_Higgsino.pdf)
+  * [20170522](https://indico.cern.ch/event/637731/contributions/2601649/attachments/1463775/2261979/NUHM2_Interpretation.pdf)
+  * [20170717](https://indico.cern.ch/event/637739/contributions/2663804/attachments/1493904/2323406/NUHM2_Validation.pdf)
+  * [20170814](https://indico.cern.ch/event/655274/contributions/2691216/attachments/1507932/2350235/nuhm2-20170814-1-1.pdf)
+  * [20170904](https://indico.cern.ch/event/655277/contributions/2710274/attachments/1517711/2369844/NUHM2_UL.pdf)
+  * [20170925](https://indico.cern.ch/event/655280/contributions/2733033/attachments/1529277/2392817/NUHM2_UL_MCProd.pdf)
 
 ---
 
