@@ -11,9 +11,9 @@ The NUHM2 Higgsino study
     * [HIGGSINO-24](https://its.cern.ch/jira/browse/HIGGSINO-24): Discussion of Interpretations for Compressed Paper
     * [HIGGSINO-28](https://its.cern.ch/jira/browse/HIGGSINO-28): Discussion of NUHM2
     * 42 and 45 also need to read
+    * [HIGGSINO-46](https://its.cern.ch/jira/browse/HIGGSINO-46): Unblinding results
   * EB meeting: [1st](https://indico.cern.ch/event/645489/), [2nd](https://indico.cern.ch/event/648343/)
   * [Internal note](https://cds.cern.ch/record/2235272)
-  * [Unblinding results](https://its.cern.ch/jira/browse/HIGGSINO-46)
   * [SUSY approval](https://indico.cern.ch/event/658796/) by Sheena
   * [Joana's talk](https://indico.cern.ch/event/579467/contributions/2645956/attachments/1486142/2307852/CompressedPostFAR_JMM_300617.pdf)
 * The common framework
