@@ -12,7 +12,8 @@ The NUHM2 Higgsino study
     * [HIGGSINO-16](https://its.cern.ch/jira/browse/HIGGSINO-16): The production notification
     * [HIGGSINO-24](https://its.cern.ch/jira/browse/HIGGSINO-24): Discussion of Interpretations for Compressed Paper
     * [HIGGSINO-28](https://its.cern.ch/jira/browse/HIGGSINO-28): Discussion of NUHM2
-    * 42 and 45 also need to read
+    * 45 also need to read
+    * [HIGGSINO-42](https://its.cern.ch/jira/browse/HIGGSINO-42): v1.8 production
     * [HIGGSINO-46](https://its.cern.ch/jira/browse/HIGGSINO-46): Unblinding results
     * [HIGGSINO-57](https://its.cern.ch/jira/browse/HIGGSINO-57): v1.9 production
   * EB meeting: [1st](https://indico.cern.ch/event/645489/) by Joey, [2nd](https://indico.cern.ch/event/648343/) by Joana
