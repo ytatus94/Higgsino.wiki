@@ -8,6 +8,9 @@ The NUHM2 Higgsino study
 [https://indico.cern.ch/category/3818/](https://indico.cern.ch/category/3818/)
   * Meeting time: Monday at 2pm.
   * [JIRA](https://its.cern.ch/jira/projects/HIGGSINO/issues/HIGGSINO-28?filter=allopenissues)
+    * [HIGGSINO-24](https://its.cern.ch/jira/browse/HIGGSINO-24): Discussion of Interpretations for Compressed Paper
+    * [HIGGSINO-28](https://its.cern.ch/jira/browse/HIGGSINO-28): Discussion of NUHM2
+    * 42 and 45 also need to read
   * EB meeting: [1st](https://indico.cern.ch/event/645489/), [2nd](https://indico.cern.ch/event/648343/)
   * [Internal note](https://cds.cern.ch/record/2235272)
   * [Unblinding results](https://its.cern.ch/jira/browse/HIGGSINO-46)
@@ -24,9 +27,7 @@ The NUHM2 Higgsino study
     * ouhep04@cern: `/UserDisk2/yushen/Higgsino`
     * ouhep05@nhn: `/raid05/atlas/data/Higgsino`
   * [Spreadsheet](https://docs.google.com/spreadsheets/d/15gDZOmVWXdwX_1LQgPdSk_EhdbcNeFzuqZK12Wm7HHI/edit#gid=0) for cutflow comparison
-* Discussion of Interpretations for Compressed Paper: [https://its.cern.ch/jira/browse/HIGGSINO-24](https://its.cern.ch/jira/browse/HIGGSINO-24)
-* Discussion of NUHM2: [https://its.cern.ch/jira/browse/HIGGSINO-28](https://its.cern.ch/jira/browse/HIGGSINO-28)
-42 and 45 also need to read
+
 ---
 
 * Truth study
