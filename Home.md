@@ -128,6 +128,9 @@ The NUHM2 Higgsino study
 * SUSY16 and TRUTH3 request for new NUHM2 samples
   * Requests: [ATLSUSYDPD-1019](https://its.cern.ch/jira/browse/ATLSUSYDPD-1019)
   * Trains: [train 1](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13441), [train 2](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13442), [train 3](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13543)
+
+---
+
 * List of EVNT dataset:
   `mc15_13TeV.394301.MGPy8EG_A14N23LO_NUHM2_m12_300_weak_C1C1_2LMET50_MadSpin.evgen.EVNT.e6233`
   `mc15_13TeV.394302.MGPy8EG_A14N23LO_NUHM2_m12_300_weak_N2C1m_2LMET50_MadSpin.evgen.EVNT.e6233`
