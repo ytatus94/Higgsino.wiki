@@ -7,13 +7,13 @@ The NUHM2 Higgsino study
 * The Indico page of Higgsino Working Group: 
 [https://indico.cern.ch/category/3818/](https://indico.cern.ch/category/3818/)
   * Meeting time: Monday at 2pm.
+  * [Internal note](https://cds.cern.ch/record/2235272)
   * [JIRA](https://its.cern.ch/jira/projects/HIGGSINO/issues/HIGGSINO-28?filter=allopenissues)
     * [HIGGSINO-24](https://its.cern.ch/jira/browse/HIGGSINO-24): Discussion of Interpretations for Compressed Paper
     * [HIGGSINO-28](https://its.cern.ch/jira/browse/HIGGSINO-28): Discussion of NUHM2
     * 42 and 45 also need to read
     * [HIGGSINO-46](https://its.cern.ch/jira/browse/HIGGSINO-46): Unblinding results
-  * EB meeting: [1st](https://indico.cern.ch/event/645489/), [2nd](https://indico.cern.ch/event/648343/)
-  * [Internal note](https://cds.cern.ch/record/2235272)
+  * EB meeting: [1st](https://indico.cern.ch/event/645489/) by Joey, [2nd](https://indico.cern.ch/event/648343/) by Joana
   * [SUSY approval](https://indico.cern.ch/event/658796/) by Sheena
   * [Joana's talk](https://indico.cern.ch/event/579467/contributions/2645956/attachments/1486142/2307852/CompressedPostFAR_JMM_300617.pdf)
 * The common framework
