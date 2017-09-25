@@ -29,8 +29,8 @@ The NUHM2 Higgsino study
 * The common ntuples:
   * [Spreadsheet](https://docs.google.com/spreadsheets/d/15gDZOmVWXdwX_1LQgPdSk_EhdbcNeFzuqZK12Wm7HHI/edit#gid=0) for cutflow comparison
   * The common ntuples are downloaded to
-    * ouhep04@cern: `/UserDisk2/yushen/Higgsino`
-    * ouhep05@nhn: `/raid05/atlas/data/Higgsino`
+    * `ouhep04@cern: /UserDisk2/yushen/Higgsino/`
+    * `ouhep05@nhn: /raid05/atlas/data/Higgsino/`
 
 ---
 
@@ -62,8 +62,8 @@ The NUHM2 Higgsino study
 * 20170502
   * The [train](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=11931) for SUSY16 p2952.
   * The SUSY16 p2952 are downloaded to
-    * ouhep04@cern: `/UserDisk2/yushen/NUHM2/SUSY_DAOD/p2952`
-    * ouhep05@nhn: `/raid05/atlas/data/NUHM2/SUSY_DAOD/p2952`
+    * ouhep04@cern: `/UserDisk2/yushen/NUHM2/SUSY_DAOD/p2952/`
+    * ouhep05@nhn: `/raid05/atlas/data/NUHM2/SUSY_DAOD/p2952/`
   * The list of dataset
     `mc15_13TeV.370617.MGPy8EG_A14N23LO_NUHM2_m12_300_weak.merge.DAOD_SUSY16.e4209_a766_a821_r7676_p2952`
     `mc15_13TeV.370618.MGPy8EG_A14N23LO_NUHM2_m12_350_weak.merge.DAOD_SUSY16.e4209_a766_a821_r7676_p2952`
@@ -88,10 +88,10 @@ The NUHM2 Higgsino study
     `mc15_13TeV.370622.MGPy8EG_A14N23LO_NUHM2_m12_700_weak.evgen.EVNT.e4209`
     `mc15_13TeV.370623.MGPy8EG_A14N23LO_NUHM2_m12_800_weak.evgen.EVNT.e4209`
   * The official productions:
-    * ouhep04@cern: `/UserDisk2/yushen/NUHM2/SUSY_DAOD/TRUTH3`
-    * ouhep05@nhn: `/raid05/atlas/data/NUHM2/SUSY_DAOD/TRUTH3`
+    * `ouhep04@cern: /UserDisk2/yushen/NUHM2/TRUTH3_DAOD/`
+    * `ouhep05@nhn: /raid05/atlas/data/NUHM2/TRUTH3_DAOD/`
   * My private productions:
-    * ouhep05@nhn: `/home/shen/raid05/Higgsino/TRUTH3_DAOD/`
+    * `ouhep05@nhn: /home/shen/raid05/Higgsino/private_TRUTH3_DAOD/`
     * I sent my private productions to Judita because the official productions are not ready at that time.
 
 ---
@@ -106,20 +106,28 @@ The NUHM2 Higgsino study
     `mc15_13TeV.370622.MGPy8EG_A14N23LO_NUHM2_m12_700_weak.evgen.log.e4209`
     `mc15_13TeV.370623.MGPy8EG_A14N23LO_NUHM2_m12_800_weak.evgen.log.e4209`
   * The log files are downloaded to
-    * ouhep04@cern: `/UserDisk2/yushen/NUHM2/evgen`
-    * ouhep05@nhn: `/raid05/atlas/data/NUHM2/evgen`
+    * ouhep04@cern: `/UserDisk2/yushen/NUHM2/evgen/`
+    * ouhep05@nhn: `/raid05/atlas/data/NUHM2/evgen/`
 
 ---
 
 * [MadGraph5_aMC](https://twiki.cern.ch/twiki/bin/viewauth/AtlasProtected/MadGraph5aMCatNLOForAtlas)
-* Higgsino simplified model [MadGraphControl](https://svnweb.cern.ch/trac/atlasoff/browser/Generators/MC15JobOptions/trunk/common/MadGraph/MadGraphControl_SimplifiedModel_higgsino.py)
-* [Cross section](https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/trunk/data/mc15_13TeV/MGPy8EG_A14N23LO_Higgsino_2L.txt) file
-* [SLHA](https://svnweb.cern.ch/trac/atlasoff/browser/Generators/MC15JobOptions/trunk/susycontrol/param_card.SM.C1N1.N2_ZN1.dat) file
 
 ---
 
-* MC production request: [ATLMCPROD-4894](https://its.cern.ch/jira/browse/ATLMCPROD-4894)
-* MC production [train](https://prodtask-dev.cern.ch/prodtask/inputlist_with_request/13302/)
+* Higgsino simplified model
+  * [MadGraphControl](https://svnweb.cern.ch/trac/atlasoff/browser/Generators/MC15JobOptions/trunk/common/MadGraph/MadGraphControl_SimplifiedModel_higgsino.py)
+  * [Cross section](https://svnweb.cern.ch/trac/atlasoff/browser/PhysicsAnalysis/SUSYPhys/SUSYTools/trunk/data/mc15_13TeV/MGPy8EG_A14N23LO_Higgsino_2L.txt) file
+  * [SLHA](https://svnweb.cern.ch/trac/atlasoff/browser/Generators/MC15JobOptions/trunk/susycontrol/param_card.SM.C1N1.N2_ZN1.dat) file
+
+---
+
+* Compressed + Compressed MC production
+  * request: [ATLMCPROD-4894](https://its.cern.ch/jira/browse/ATLMCPROD-4894)
+  * [train](https://prodtask-dev.cern.ch/prodtask/inputlist_with_request/13302/)
+* SUSY16 and TRUTH3 request for new NUHM2 samples
+  * Requests: [ATLSUSYDPD-1019](https://its.cern.ch/jira/browse/ATLSUSYDPD-1019)
+  * Trains: [train 1](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13441), [train 2](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13442), [train 3](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13543)
 
 ---
 
@@ -136,7 +144,3 @@ Common ntuple v1.8 samples for reweigting
 * `MGPy8EG_A14N23LO_SM_Higgsino_190_150_2LMET50_MadSpin_SusySkimHiggsino_v1.8b_SUSY16_tree_NoSys.root`
 
 ---
-
-SUSY16 and TRUTH3 request for new NUHM2 samples
-* Requests: [ATLSUSYDPD-1019](https://its.cern.ch/jira/browse/ATLSUSYDPD-1019)
-* Trains: [train 1](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13441), [train 2](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13442), [train 3](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13543)
