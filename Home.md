@@ -8,8 +8,7 @@ The NUHM2 Higgsino study
 [https://indico.cern.ch/category/3818/](https://indico.cern.ch/category/3818/)
   * Meeting time: Monday at 2pm.
   * [Internal note](https://cds.cern.ch/record/2235272)
-  * [Paper](https://svnweb.cern.ch/trac/atlasphys-susp/browser/Physics/SUSY/Papers/Electroweak2017/Compressed/paper)
-  * [Paper draft](https://cds.cern.ch/record/2284973) on CDS
+  * Paper draft on [SVN](https://svnweb.cern.ch/trac/atlasphys-susp/browser/Physics/SUSY/Papers/Electroweak2017/Compressed/paper) and on [CDS](https://cds.cern.ch/record/2284973)
   * [JIRA](https://its.cern.ch/jira/projects/HIGGSINO/issues/HIGGSINO-28?filter=allopenissues)
     * [HIGGSINO-16](https://its.cern.ch/jira/browse/HIGGSINO-16): The production notification
     * [HIGGSINO-24](https://its.cern.ch/jira/browse/HIGGSINO-24): Discussion of Interpretations for Compressed Paper
