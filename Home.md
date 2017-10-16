@@ -21,7 +21,7 @@ The NUHM2 Higgsino study
   * EB meeting: [1st](https://indico.cern.ch/event/645489/) by Joey, [2nd](https://indico.cern.ch/event/648343/) by Joana
   * [SUSY approval](https://indico.cern.ch/event/658796/) by Sheena
   * [Joana's talk](https://indico.cern.ch/event/579467/contributions/2645956/attachments/1486142/2307852/CompressedPostFAR_JMM_300617.pdf)
-
+  * [Elodie's talk](https://indico.cern.ch/event/664692/contributions/2715091/attachments/1520317/2374804/170908_higgsino_ewk_er.pdf)
 ---
 
 * The common framework
