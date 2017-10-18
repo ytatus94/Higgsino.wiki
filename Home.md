@@ -125,6 +125,8 @@ The NUHM2 Higgsino study
 
 ---
 
+* [SUSY request for NUHM2 Compressed Production for the Higgsino Analysis](https://its.cern.ch/jira/browse/ATLMCPROD-4995)
+
 * Compressed + Compressed MC production
   * request: [ATLMCPROD-4894](https://its.cern.ch/jira/browse/ATLMCPROD-4894)
   * [train](https://prodtask-dev.cern.ch/prodtask/inputlist_with_request/13302/)
