@@ -56,6 +56,8 @@ The NUHM2 Higgsino study
   * [20170814](https://indico.cern.ch/event/655274/contributions/2691216/attachments/1507932/2350235/nuhm2-20170814-1-1.pdf)
   * [20170904](https://indico.cern.ch/event/655277/contributions/2710274/attachments/1517711/2369844/NUHM2_UL.pdf)
   * [20170925](https://indico.cern.ch/event/655280/contributions/2733033/attachments/1529277/2392817/NUHM2_UL_MCProd.pdf)
+  * [SUSY Electroweak Meeting - 2/3L kickoff](https://indico.cern.ch/event/666985/)
+  * [https://indico.cern.ch/event/673241/](https://indico.cern.ch/event/673241/)
 
 ---
 
