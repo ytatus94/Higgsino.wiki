@@ -136,6 +136,8 @@ The NUHM2 Higgsino study
 * SUSY16 and TRUTH3 request for new NUHM2 samples
   * Requests: [ATLSUSYDPD-1019](https://its.cern.ch/jira/browse/ATLSUSYDPD-1019)
   * Trains: [train 1](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13441), [train 2](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13442), [train 3](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13543)
+* NUHM2 in MC16a for the Higgsino Analysis
+  * Requests: [https://its.cern.ch/jira/browse/ATLMCPROD-5225]
 
 ---
 
