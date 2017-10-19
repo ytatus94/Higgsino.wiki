@@ -133,6 +133,10 @@ The NUHM2 Higgsino study
 * Compressed + Compressed MC production
   * request: [ATLMCPROD-4894](https://its.cern.ch/jira/browse/ATLMCPROD-4894)
   * [train](https://prodtask-dev.cern.ch/prodtask/inputlist_with_request/13302/)
+* NUHM2 Accessible + Accessible MC production
+  * Abe requested this
+  * [ATLMCPROD-1489](https://its.cern.ch/jira/browse/ATLMCPROD-1489)
+  * [ATLMCPROD-1758](https://its.cern.ch/jira/browse/ATLMCPROD-1758)
 * SUSY16 and TRUTH3 request for new NUHM2 samples
   * Requests: [ATLSUSYDPD-1019](https://its.cern.ch/jira/browse/ATLSUSYDPD-1019)
   * Trains: [train 1](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13441), [train 2](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13442), [train 3](https://prodtask-dev.cern.ch/prodtask/task_table/#/?time_period=all&task_type=production&request=13543)
