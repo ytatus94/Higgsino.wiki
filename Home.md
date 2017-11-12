@@ -9,6 +9,7 @@ The NUHM2 Higgsino study
   * Meeting time: Monday at 2pm.
   * [Internal note](https://cds.cern.ch/record/2235272)
   * Paper draft on [SVN](https://svnweb.cern.ch/trac/atlasphys-susp/browser/Physics/SUSY/Papers/Electroweak2017/Compressed/paper) and on [CDS](https://cds.cern.ch/record/2284973)
+  * ATLAS publication draft: [ATLAS-SUSY-2016-25-002](https://cds.cern.ch/record/2292513?ln=en)
   * [JIRA](https://its.cern.ch/jira/projects/HIGGSINO/issues/HIGGSINO-28?filter=allopenissues)
     * [HIGGSINO-16](https://its.cern.ch/jira/browse/HIGGSINO-16): The production notification
     * [HIGGSINO-24](https://its.cern.ch/jira/browse/HIGGSINO-24): Discussion of Interpretations for Compressed Paper
