@@ -10,6 +10,22 @@ The NUHM2 Higgsino study
   * [Internal note](https://cds.cern.ch/record/2235272)
   * Paper draft on [SVN](https://svnweb.cern.ch/trac/atlasphys-susp/browser/Physics/SUSY/Papers/Electroweak2017/Compressed/paper) and on [CDS](https://cds.cern.ch/record/2284973)
   * ATLAS publication draft: [ATLAS-SUSY-2016-25-001](https://cds.cern.ch/record/2290081), [ATLAS-SUSY-2016-25-002](https://cds.cern.ch/record/2292513?ln=en)
+  * https://cds.cern.ch/record/2290158
+  * https://cds.cern.ch/record/2290158
+  * https://cds.cern.ch/record/2290158
+  * https://cds.cern.ch/record/2290768
+  * https://cds.cern.ch/record/2290877
+  * https://cds.cern.ch/record/2290885
+  * https://cds.cern.ch/record/2291173
+  * https://cds.cern.ch/record/2290158
+  * https://cds.cern.ch/record/2290885
+  * https://cds.cern.ch/record/2290768
+  * https://cds.cern.ch/record/2290877
+  * https://cds.cern.ch/record/2291173
+  * https://cds.cern.ch/record/2292485
+  * https://cds.cern.ch/record/2292485
+  * https://cds.cern.ch/record/2284973
+  * https://cds.cern.ch/record/2292513
   * [JIRA](https://its.cern.ch/jira/projects/HIGGSINO/issues/HIGGSINO-28?filter=allopenissues)
     * [HIGGSINO-16](https://its.cern.ch/jira/browse/HIGGSINO-16): The production notification
     * [HIGGSINO-24](https://its.cern.ch/jira/browse/HIGGSINO-24): Discussion of Interpretations for Compressed Paper
@@ -24,6 +40,7 @@ The NUHM2 Higgsino study
   * [Joana's talk](https://indico.cern.ch/event/579467/contributions/2645956/attachments/1486142/2307852/CompressedPostFAR_JMM_300617.pdf)
   * [Elodie's talk](https://indico.cern.ch/event/664692/contributions/2715091/attachments/1520317/2374804/170908_higgsino_ewk_er.pdf)
   * [Jesse's open presentation](https://indico.cern.ch/event/676709/)
+  * [Mike's slide](https://indico.cern.ch/event/655206/contributions/2668567/attachments/1496903/2329461/Higgsino_20170721_SUSYEWK.pdf)
 ---
 
 * The common framework
