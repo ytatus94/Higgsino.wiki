@@ -31,7 +31,7 @@ The NUHM2 Higgsino study
   * [SUSY approval](https://indico.cern.ch/event/658796/) by Sheena
   * [Joana's talk](https://indico.cern.ch/event/579467/contributions/2645956/attachments/1486142/2307852/CompressedPostFAR_JMM_300617.pdf)
   * [Elodie's talk](https://indico.cern.ch/event/664692/contributions/2715091/attachments/1520317/2374804/170908_higgsino_ewk_er.pdf)
-  * [Jesse's open presentation](https://indico.cern.ch/event/676709/)
+  * Jesse's [open presentation](https://indico.cern.ch/event/676709/)
   * [Mike's slide](https://indico.cern.ch/event/655206/contributions/2668567/attachments/1496903/2329461/Higgsino_20170721_SUSYEWK.pdf)
 ---
 
