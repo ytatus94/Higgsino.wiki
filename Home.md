@@ -11,19 +11,13 @@ The NUHM2 Higgsino study
   * Paper draft on [SVN](https://svnweb.cern.ch/trac/atlasphys-susp/browser/Physics/SUSY/Papers/Electroweak2017/Compressed/paper) and on [CDS](https://cds.cern.ch/record/2284973)
   * ATLAS publication draft:
     * [ATLAS-SUSY-2016-25-001](https://cds.cern.ch/record/2290081)
-      * [comment-001]()
-      * [comment-002]()
-      * [comment-003]()
-      * [comment-004]()
-      * [comment-005]()
-      * [comment-006]()
+      * [comment-001](https://cds.cern.ch/record/2290158)
+      * [comment-002](https://cds.cern.ch/record/2290768)
+      * [comment-003](https://cds.cern.ch/record/2290877)
+      * [comment-004](https://cds.cern.ch/record/2290885)
+      * [comment-005](https://cds.cern.ch/record/2291173)
+      * [comment-006](https://cds.cern.ch/record/2292485)
     * [ATLAS-SUSY-2016-25-002](https://cds.cern.ch/record/2292513?ln=en)
-  * https://cds.cern.ch/record/2290158, https://cds.cern.ch/record/2290158, https://cds.cern.ch/record/2290158, https://cds.cern.ch/record/2290158
-  * https://cds.cern.ch/record/2290768, https://cds.cern.ch/record/2290768
-  * https://cds.cern.ch/record/2290877, https://cds.cern.ch/record/2290877
-  * https://cds.cern.ch/record/2290885, https://cds.cern.ch/record/2290885
-  * https://cds.cern.ch/record/2291173, https://cds.cern.ch/record/2291173
-  * https://cds.cern.ch/record/2292485, https://cds.cern.ch/record/2292485
   * https://cds.cern.ch/record/2284973
   * https://cds.cern.ch/record/2292513
   * [JIRA](https://its.cern.ch/jira/projects/HIGGSINO/issues/HIGGSINO-28?filter=allopenissues)
