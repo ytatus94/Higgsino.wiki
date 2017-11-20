@@ -20,6 +20,10 @@ The NUHM2 Higgsino study
     * [ATLAS-SUSY-2016-25-002](https://cds.cern.ch/record/2292513)
       * [comment-001](https://cds.cern.ch/record/2292843)
       * [comment-002](https://cds.cern.ch/record/2292956)
+      * [comment-003](https://cds.cern.ch/record/2293028)
+      * [comment-004]
+      * [comment-005](https://cds.cern.ch/record/2293300)
+      * [comment-006](https://cds.cern.ch/record/2293313)
   * [JIRA](https://its.cern.ch/jira/projects/HIGGSINO/issues/HIGGSINO-28?filter=allopenissues)
     * [HIGGSINO-16](https://its.cern.ch/jira/browse/HIGGSINO-16): The production notification
     * [HIGGSINO-24](https://its.cern.ch/jira/browse/HIGGSINO-24): Discussion of Interpretations for Compressed Paper
