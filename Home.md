@@ -21,7 +21,7 @@ The NUHM2 Higgsino study
       * [comment-001](https://cds.cern.ch/record/2292843)
       * [comment-002](https://cds.cern.ch/record/2292956)
       * [comment-003](https://cds.cern.ch/record/2293028)
-      * [comment-004]
+      * [comment-004](https://cds.cern.ch/record/2293058)
       * [comment-005](https://cds.cern.ch/record/2293300)
       * [comment-006](https://cds.cern.ch/record/2293313)
   * [JIRA](https://its.cern.ch/jira/projects/HIGGSINO/issues/HIGGSINO-28?filter=allopenissues)
