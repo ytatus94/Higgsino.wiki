@@ -39,6 +39,8 @@ The NUHM2 Higgsino study
   * [Elodie's talk](https://indico.cern.ch/event/664692/contributions/2715091/attachments/1520317/2374804/170908_higgsino_ewk_er.pdf)
   * Jesse's [open presentation](https://indico.cern.ch/event/676709/)
   * [Mike's slide](https://indico.cern.ch/event/655206/contributions/2668567/attachments/1496903/2329461/Higgsino_20170721_SUSYEWK.pdf)
+* [Public page](https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/SUSY-2016-25/)
+
 ---
 
 * The common framework
